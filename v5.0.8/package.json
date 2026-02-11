@@ -1,0 +1,7 @@
+{
+  "name": "poc-ghsa-37qj-v5.0.8",
+  "private": true,
+  "dependencies": {
+    "fast-xml-parser": "5.0.8"
+  }
+}
